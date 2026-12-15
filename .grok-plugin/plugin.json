@@ -1,0 +1,22 @@
+{
+  "name": "transcend-rails",
+  "version": "1.0.0",
+  "description": "Govern what AI agents can do in your organization from Grok Build — policy-as-code, approvals, and audited MCP tool access through Transcend Rails Agent Controls.",
+  "author": {
+    "name": "Transcend",
+    "email": "safaa@transcend.io",
+    "url": "https://withrails.ai"
+  },
+  "repository": "https://github.com/transcend-io/transcend-rails-grok-plugin",
+  "homepage": "https://withrails.ai",
+  "license": "MIT",
+  "keywords": [
+    "transcend rails",
+    "agent controls",
+    "mcp",
+    "policy",
+    "governance",
+    "grok"
+  ],
+  "logo": "assets/logo.png"
+}
